@@ -145,7 +145,6 @@ export default function SubjectLessons() {
               <div className="p-8 flex flex-col flex-grow">
                 <div className="flex items-center gap-2 mb-4">
                   <Clock className="w-4 h-4 text-secondary" />
-                  <span className="text-[10px] font-black text-secondary uppercase tracking-widest">45 Minutes</span>
                 </div>
                 <h3 className="text-xl font-black text-on-surface mb-3 line-clamp-1 group-hover:text-primary transition-colors tracking-tight">{course.title}</h3>
                 <p className="text-sm text-on-surface-variant font-medium line-clamp-2 mb-8 flex-grow leading-relaxed">
